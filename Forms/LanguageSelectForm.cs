@@ -3,7 +3,7 @@ using System.Drawing;
 using System.Globalization;
 using System.Windows.Forms;
 
-namespace WordleApp
+namespace WordleApp.Forms
 {
     /// <summary>
     /// Formulari de selecció d'idioma que es mostra a l'inici de l'aplicació

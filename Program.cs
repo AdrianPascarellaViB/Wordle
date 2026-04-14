@@ -1,5 +1,7 @@
 namespace WordleApp;
 
+using WordleApp.Forms;
+
 static class Program
 {
     /// <summary>

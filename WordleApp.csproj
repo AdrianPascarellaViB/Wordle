@@ -9,78 +9,78 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <EmbeddedResource Update="Form1.resx">
+    <EmbeddedResource Update="Forms\Form1.resx">
       <DependentUpon>Form1.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Update="Form1.es.resx">
+    <EmbeddedResource Update="Forms\Form1.es.resx">
       <DependentUpon>Form1.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Update="Form1.en.resx">
+    <EmbeddedResource Update="Forms\Form1.en.resx">
       <DependentUpon>Form1.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Update="Form1.fr.resx">
+    <EmbeddedResource Update="Forms\Form1.fr.resx">
       <DependentUpon>Form1.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Update="Form1.de.resx">
+    <EmbeddedResource Update="Forms\Form1.de.resx">
       <DependentUpon>Form1.cs</DependentUpon>
     </EmbeddedResource>
 
-    <EmbeddedResource Update="HelpForm.resx">
+    <EmbeddedResource Update="Forms\HelpForm.resx">
       <DependentUpon>HelpForm.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Update="HelpForm.es.resx">
+    <EmbeddedResource Update="Forms\HelpForm.es.resx">
       <DependentUpon>HelpForm.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Update="HelpForm.en.resx">
+    <EmbeddedResource Update="Forms\HelpForm.en.resx">
       <DependentUpon>HelpForm.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Update="HelpForm.fr.resx">
+    <EmbeddedResource Update="Forms\HelpForm.fr.resx">
       <DependentUpon>HelpForm.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Update="HelpForm.de.resx">
+    <EmbeddedResource Update="Forms\HelpForm.de.resx">
       <DependentUpon>HelpForm.cs</DependentUpon>
     </EmbeddedResource>
 
-    <EmbeddedResource Update="StatsForm.resx">
+    <EmbeddedResource Update="Forms\StatsForm.resx">
       <DependentUpon>StatsForm.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Update="StatsForm.es.resx">
+    <EmbeddedResource Update="Forms\StatsForm.es.resx">
       <DependentUpon>StatsForm.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Update="StatsForm.en.resx">
+    <EmbeddedResource Update="Forms\StatsForm.en.resx">
       <DependentUpon>StatsForm.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Update="StatsForm.fr.resx">
+    <EmbeddedResource Update="Forms\StatsForm.fr.resx">
       <DependentUpon>StatsForm.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Update="StatsForm.de.resx">
+    <EmbeddedResource Update="Forms\StatsForm.de.resx">
       <DependentUpon>StatsForm.cs</DependentUpon>
     </EmbeddedResource>
 
-    <EmbeddedResource Update="InputWordForm.resx">
+    <EmbeddedResource Update="Forms\InputWordForm.resx">
       <DependentUpon>InputWordForm.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Update="InputWordForm.es.resx">
+    <EmbeddedResource Update="Forms\InputWordForm.es.resx">
       <DependentUpon>InputWordForm.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Update="InputWordForm.en.resx">
+    <EmbeddedResource Update="Forms\InputWordForm.en.resx">
       <DependentUpon>InputWordForm.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Update="InputWordForm.fr.resx">
+    <EmbeddedResource Update="Forms\InputWordForm.fr.resx">
       <DependentUpon>InputWordForm.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Update="InputWordForm.de.resx">
+    <EmbeddedResource Update="Forms\InputWordForm.de.resx">
       <DependentUpon>InputWordForm.cs</DependentUpon>
     </EmbeddedResource>
 
-    <EmbeddedResource Update="Strings.resx">
+    <EmbeddedResource Update="Resources\Strings.resx">
       <Generator>ResXFileCodeGenerator</Generator>
       <LastGenOutput>Strings.Designer.cs</LastGenOutput>
     </EmbeddedResource>
-    <EmbeddedResource Update="Strings.es.resx" />
-    <EmbeddedResource Update="Strings.en.resx" />
-    <EmbeddedResource Update="Strings.fr.resx" />
-    <EmbeddedResource Update="Strings.de.resx" />
+    <EmbeddedResource Update="Resources\Strings.es.resx" />
+    <EmbeddedResource Update="Resources\Strings.en.resx" />
+    <EmbeddedResource Update="Resources\Strings.fr.resx" />
+    <EmbeddedResource Update="Resources\Strings.de.resx" />
   </ItemGroup>
 
 </Project>

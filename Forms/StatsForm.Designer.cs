@@ -1,4 +1,4 @@
-namespace WordleApp
+namespace WordleApp.Forms
 {
     partial class StatsForm
     {

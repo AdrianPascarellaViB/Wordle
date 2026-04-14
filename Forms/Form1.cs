@@ -5,7 +5,9 @@ using System.Globalization;
 using System.Resources;
 using System.Windows.Forms;
 
-namespace WordleApp
+using WordleApp.Core;
+
+namespace WordleApp.Forms
 {
     public partial class Form1 : Form
     {
@@ -16,7 +18,7 @@ namespace WordleApp
         private Dictionary<char, Button> keyboardButtons;
 
         // Gestor de recursos per als missatges en temps d'execució
-        private ResourceManager rm = new ResourceManager("WordleApp.Strings", typeof(Form1).Assembly);
+        private ResourceManager rm = new ResourceManager("WordleApp.Resources.Strings", typeof(Form1).Assembly);
 
         // Colores
         private Color colorCorrect = Color.FromArgb(76, 175, 80); // Verde
@@ -136,7 +138,7 @@ namespace WordleApp
             }
 
             // 6. Actualitzar el ResourceManager per als nous missatges
-            rm = new ResourceManager("WordleApp.Strings", typeof(Form1).Assembly);
+            rm = new ResourceManager("WordleApp.Resources.Strings", typeof(Form1).Assembly);
         }
 
         private void mnuCatala_Click(object? sender, EventArgs e)

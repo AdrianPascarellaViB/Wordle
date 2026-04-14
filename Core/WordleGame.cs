@@ -2,7 +2,7 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 
-namespace WordleApp
+namespace WordleApp.Core
 {
     public enum LetterState
     {

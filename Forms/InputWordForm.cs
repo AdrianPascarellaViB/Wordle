@@ -3,13 +3,13 @@ using System.Drawing;
 using System.Resources;
 using System.Windows.Forms;
 
-namespace WordleApp
+namespace WordleApp.Forms
 {
     public partial class InputWordForm : Form
     {
         public string SelectedWord { get; private set; } = "";
         // Gestor de recursos per als missatges en temps d'execució
-        private ResourceManager rm = new ResourceManager("WordleApp.Strings", typeof(InputWordForm).Assembly);
+        private ResourceManager rm = new ResourceManager("WordleApp.Resources.Strings", typeof(InputWordForm).Assembly);
 
         public InputWordForm()
         {

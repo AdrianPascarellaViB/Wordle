@@ -3,13 +3,15 @@ using System.Drawing;
 using System.Resources;
 using System.Windows.Forms;
 
-namespace WordleApp
+using WordleApp.Core;
+
+namespace WordleApp.Forms
 {
     public partial class StatsForm : Form
     {
         private GameStats stats;
         // Gestor de recursos per als missatges en temps d'execució
-        private ResourceManager rm = new ResourceManager("WordleApp.Strings", typeof(StatsForm).Assembly);
+        private ResourceManager rm = new ResourceManager("WordleApp.Resources.Strings", typeof(StatsForm).Assembly);
 
         public StatsForm(GameStats gameStats)
         {
