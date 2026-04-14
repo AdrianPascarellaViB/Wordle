@@ -1,6 +1,8 @@
 using System;
 using System.Collections.Generic;
 using System.Drawing;
+using System.Globalization;
+using System.Resources;
 using System.Windows.Forms;
 
 namespace WordleApp
@@ -12,6 +14,9 @@ namespace WordleApp
 
         private Label[,] gridLabels;
         private Dictionary<char, Button> keyboardButtons;
+
+        // Gestor de recursos per als missatges en temps d'execució
+        private ResourceManager rm = new ResourceManager("WordleApp.Strings", typeof(Form1).Assembly);
 
         // Colores
         private Color colorCorrect = Color.FromArgb(76, 175, 80); // Verde
@@ -54,6 +59,70 @@ namespace WordleApp
             keyboardButtons.Add('M', btnKb_M);
         }
 
+        // =============================================
+        // Mètodes per canviar l'idioma en temps d'execució
+        // =============================================
+        private void ChangeLanguage(string cultureCode)
+        {
+            Thread.CurrentThread.CurrentUICulture = new CultureInfo(cultureCode);
+            // Recarregar el formulari
+            this.Controls.Clear();
+            InitializeComponent();
+
+            // Reinicialitzar la matriu de labels i el teclat
+            gridLabels = new Label[6, 5] {
+                { lblGrid_0_0, lblGrid_0_1, lblGrid_0_2, lblGrid_0_3, lblGrid_0_4 },
+                { lblGrid_1_0, lblGrid_1_1, lblGrid_1_2, lblGrid_1_3, lblGrid_1_4 },
+                { lblGrid_2_0, lblGrid_2_1, lblGrid_2_2, lblGrid_2_3, lblGrid_2_4 },
+                { lblGrid_3_0, lblGrid_3_1, lblGrid_3_2, lblGrid_3_3, lblGrid_3_4 },
+                { lblGrid_4_0, lblGrid_4_1, lblGrid_4_2, lblGrid_4_3, lblGrid_4_4 },
+                { lblGrid_5_0, lblGrid_5_1, lblGrid_5_2, lblGrid_5_3, lblGrid_5_4 }
+            };
+
+            keyboardButtons = new Dictionary<char, Button>();
+            keyboardButtons.Add('Q', btnKb_Q); keyboardButtons.Add('W', btnKb_W); keyboardButtons.Add('E', btnKb_E);
+            keyboardButtons.Add('R', btnKb_R); keyboardButtons.Add('T', btnKb_T); keyboardButtons.Add('Y', btnKb_Y);
+            keyboardButtons.Add('U', btnKb_U); keyboardButtons.Add('I', btnKb_I); keyboardButtons.Add('O', btnKb_O);
+            keyboardButtons.Add('P', btnKb_P);
+            keyboardButtons.Add('A', btnKb_A); keyboardButtons.Add('S', btnKb_S); keyboardButtons.Add('D', btnKb_D);
+            keyboardButtons.Add('F', btnKb_F); keyboardButtons.Add('G', btnKb_G); keyboardButtons.Add('H', btnKb_H);
+            keyboardButtons.Add('J', btnKb_J); keyboardButtons.Add('K', btnKb_K); keyboardButtons.Add('L', btnKb_L);
+            keyboardButtons.Add('Ç', btnKb_C_cedilla);
+            keyboardButtons.Add('Z', btnKb_Z); keyboardButtons.Add('X', btnKb_X); keyboardButtons.Add('C', btnKb_C);
+            keyboardButtons.Add('V', btnKb_V); keyboardButtons.Add('B', btnKb_B); keyboardButtons.Add('N', btnKb_N);
+            keyboardButtons.Add('M', btnKb_M);
+
+            // Actualitzar el ResourceManager per als nous missatges
+            rm = new ResourceManager("WordleApp.Strings", typeof(Form1).Assembly);
+        }
+
+        private void mnuCatala_Click(object? sender, EventArgs e)
+        {
+            ChangeLanguage("ca-ES");
+        }
+
+        private void mnuCastella_Click(object? sender, EventArgs e)
+        {
+            ChangeLanguage("es");
+        }
+
+        private void mnuAngles_Click(object? sender, EventArgs e)
+        {
+            ChangeLanguage("en");
+        }
+
+        private void mnuFrances_Click(object? sender, EventArgs e)
+        {
+            ChangeLanguage("fr");
+        }
+
+        private void mnuAlemany_Click(object? sender, EventArgs e)
+        {
+            ChangeLanguage("de");
+        }
+
+        // =============================================
+
         private void Form1_Shown(object? sender, EventArgs e)
         {
             // Inicia una nueva partida al abrir
@@ -76,7 +145,10 @@ namespace WordleApp
 
             if (game != null && !game.IsGameOver && game.CurrentAttempt > 0)
             {
-                var res = MessageBox.Show("Hi ha una partida en curs. Vols descartar-la?", "Confirmar", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
+                var res = MessageBox.Show(
+                    rm.GetString("ConfirmDiscard") ?? "Hi ha una partida en curs. Vols descartar-la?",
+                    rm.GetString("Confirm") ?? "Confirmar",
+                    MessageBoxButtons.YesNo, MessageBoxIcon.Question);
                 if (res != DialogResult.Yes) return;
             }
 
@@ -203,8 +275,18 @@ namespace WordleApp
                         if (game.IsGameOver)
                         {
                             GenerateShareGrid();
-                            string msg = game.IsGameWon ? "Felicitats! Has encertat la paraula!" : "Llàstima! Has esgotat els intents. La paraula era " + (game.GetType().GetField("targetWord", System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Instance)?.GetValue(game)?.ToString() ?? "") + ".";
-                            MessageBox.Show(msg, "Fi de la partida", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                            string msg;
+                            if (game.IsGameWon)
+                            {
+                                msg = rm.GetString("WinMessage") ?? "Felicitats! Has encertat la paraula!";
+                            }
+                            else
+                            {
+                                string targetWord = game.GetType().GetField("targetWord", System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Instance)?.GetValue(game)?.ToString() ?? "";
+                                string loseTemplate = rm.GetString("LoseMessage") ?? "Llàstima! Has esgotat els intents. La paraula era {0}.";
+                                msg = string.Format(loseTemplate, targetWord);
+                            }
+                            MessageBox.Show(msg, rm.GetString("GameOver") ?? "Fi de la partida", MessageBoxButtons.OK, MessageBoxIcon.Information);
                             new StatsForm(stats).ShowDialog(this);
                         }
                     }

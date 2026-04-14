@@ -1,5 +1,6 @@
 using System;
 using System.Drawing;
+using System.Resources;
 using System.Windows.Forms;
 
 namespace WordleApp
@@ -7,6 +8,8 @@ namespace WordleApp
     public partial class StatsForm : Form
     {
         private GameStats stats;
+        // Gestor de recursos per als missatges en temps d'execució
+        private ResourceManager rm = new ResourceManager("WordleApp.Strings", typeof(StatsForm).Assembly);
 
         public StatsForm(GameStats gameStats)
         {
@@ -33,7 +36,9 @@ namespace WordleApp
             if (!string.IsNullOrEmpty(stats.LastGameShareGrid))
             {
                 Clipboard.SetText(stats.LastGameShareGrid);
-                MessageBox.Show("S'ha copiat el resum de la partida al porta-retalls!", "Wordle", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                MessageBox.Show(
+                    rm.GetString("ShareCopied") ?? "S'ha copiat el resum de la partida al porta-retalls!",
+                    "Wordle", MessageBoxButtons.OK, MessageBoxIcon.Information);
             }
         }
     }

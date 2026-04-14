@@ -15,6 +15,7 @@ namespace WordleApp
 
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(InputWordForm));
             this.txtWord = new System.Windows.Forms.TextBox();
             this.btnOk = new System.Windows.Forms.Button();
             this.lblPrompt = new System.Windows.Forms.Label();
@@ -41,7 +42,7 @@ namespace WordleApp
             this.btnOk.Name = "btnOk";
             this.btnOk.Size = new System.Drawing.Size(120, 35);
             this.btnOk.TabIndex = 1;
-            this.btnOk.Text = "COMENÇAR";
+            resources.ApplyResources(this.btnOk, "btnOk");
             this.btnOk.UseVisualStyleBackColor = false;
             this.btnOk.Click += new System.EventHandler(this.BtnOk_Click);
             // 
@@ -51,7 +52,7 @@ namespace WordleApp
             this.lblPrompt.Name = "lblPrompt";
             this.lblPrompt.Size = new System.Drawing.Size(250, 20);
             this.lblPrompt.TabIndex = 2;
-            this.lblPrompt.Text = "Introdueix la paraula a endevinar (5 lletres):";
+            resources.ApplyResources(this.lblPrompt, "lblPrompt");
             // 
             // InputWordForm
             // 
@@ -68,7 +69,7 @@ namespace WordleApp
             this.MinimizeBox = false;
             this.Name = "InputWordForm";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
-            this.Text = "Nova Partida";
+            resources.ApplyResources(this, "$this");
             this.ResumeLayout(false);
             this.PerformLayout();
 

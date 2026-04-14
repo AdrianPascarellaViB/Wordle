@@ -15,6 +15,7 @@ namespace WordleApp
 
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(HelpForm));
             this.lblTitle = new System.Windows.Forms.Label();
             this.lblDesc = new System.Windows.Forms.Label();
             
@@ -48,7 +49,7 @@ namespace WordleApp
             this.lblTitle.Name = "lblTitle";
             this.lblTitle.Size = new System.Drawing.Size(300, 30);
             this.lblTitle.TabIndex = 0;
-            this.lblTitle.Text = "COM JUGAR";
+            resources.ApplyResources(this.lblTitle, "lblTitle");
             // 
             // lblDesc
             // 
@@ -57,7 +58,7 @@ namespace WordleApp
             this.lblDesc.Name = "lblDesc";
             this.lblDesc.Size = new System.Drawing.Size(320, 140);
             this.lblDesc.TabIndex = 1;
-            this.lblDesc.Text = "Endevina la paraula amagada en 6 intents.\n\nCada intent ha de ser una paraula vàlida de 5 lletres. Prem la tecla ENTER per enviar-la.\n\nDesprés de cada intent, el color de les caselles canviarà per mostrar-te com d'aprop estàs de la paraula correcta.";
+            resources.ApplyResources(this.lblDesc, "lblDesc");
             // 
             // lblEx1_1
             // 
@@ -131,7 +132,7 @@ namespace WordleApp
             this.lblDesc1.Name = "lblDesc1";
             this.lblDesc1.Size = new System.Drawing.Size(300, 40);
             this.lblDesc1.TabIndex = 7;
-            this.lblDesc1.Text = "La lletra G està a la paraula i a la posició correcta.";
+            resources.ApplyResources(this.lblDesc1, "lblDesc1");
             // 
             // lblEx2_1
             // 
@@ -205,7 +206,7 @@ namespace WordleApp
             this.lblDesc2.Name = "lblDesc2";
             this.lblDesc2.Size = new System.Drawing.Size(300, 40);
             this.lblDesc2.TabIndex = 13;
-            this.lblDesc2.Text = "La lletra O està a la paraula però a una altra posició.";
+            resources.ApplyResources(this.lblDesc2, "lblDesc2");
             // 
             // lblEx3_1
             // 
@@ -279,7 +280,7 @@ namespace WordleApp
             this.lblDesc3.Name = "lblDesc3";
             this.lblDesc3.Size = new System.Drawing.Size(300, 40);
             this.lblDesc3.TabIndex = 19;
-            this.lblDesc3.Text = "La lletra T no és a la paraula en cap posició.";
+            resources.ApplyResources(this.lblDesc3, "lblDesc3");
             // 
             // HelpForm
             // 
@@ -312,7 +313,7 @@ namespace WordleApp
             this.MinimizeBox = false;
             this.Name = "HelpForm";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
-            this.Text = "Com jugar";
+            resources.ApplyResources(this, "$this");
             this.ResumeLayout(false);
 
         }

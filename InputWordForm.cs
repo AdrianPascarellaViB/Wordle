@@ -1,5 +1,6 @@
 using System;
 using System.Drawing;
+using System.Resources;
 using System.Windows.Forms;
 
 namespace WordleApp
@@ -7,6 +8,8 @@ namespace WordleApp
     public partial class InputWordForm : Form
     {
         public string SelectedWord { get; private set; } = "";
+        // Gestor de recursos per als missatges en temps d'execució
+        private ResourceManager rm = new ResourceManager("WordleApp.Strings", typeof(InputWordForm).Assembly);
 
         public InputWordForm()
         {
@@ -18,7 +21,10 @@ namespace WordleApp
             string word = txtWord.Text.Trim();
             if (word.Length != 5)
             {
-                MessageBox.Show("La paraula ha de tenir exactament 5 lletres.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                MessageBox.Show(
+                    rm.GetString("WordLengthError") ?? "La paraula ha de tenir exactament 5 lletres.",
+                    rm.GetString("Error") ?? "Error",
+                    MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
             }
 
@@ -26,7 +32,10 @@ namespace WordleApp
             {
                 if (!char.IsLetter(c))
                 {
-                    MessageBox.Show("La paraula només pot contenir lletres.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                    MessageBox.Show(
+                        rm.GetString("WordLettersOnly") ?? "La paraula només pot contenir lletres.",
+                        rm.GetString("Error") ?? "Error",
+                        MessageBoxButtons.OK, MessageBoxIcon.Warning);
                     return;
                 }
             }

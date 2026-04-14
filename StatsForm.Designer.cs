@@ -15,6 +15,7 @@ namespace WordleApp
 
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(StatsForm));
             this.lblTitle = new System.Windows.Forms.Label();
             this.tlpStats = new System.Windows.Forms.TableLayoutPanel();
             this.lblJugadesVal = new System.Windows.Forms.Label();
@@ -36,7 +37,7 @@ namespace WordleApp
             this.lblTitle.Name = "lblTitle";
             this.lblTitle.Size = new System.Drawing.Size(380, 30);
             this.lblTitle.TabIndex = 0;
-            this.lblTitle.Text = "ESTADÍSTIQUES";
+            resources.ApplyResources(this.lblTitle, "lblTitle");
             this.lblTitle.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
             // tlpStats
@@ -115,7 +116,7 @@ namespace WordleApp
             this.lblJugadesDesc.Name = "lblJugadesDesc";
             this.lblJugadesDesc.Size = new System.Drawing.Size(79, 36);
             this.lblJugadesDesc.TabIndex = 4;
-            this.lblJugadesDesc.Text = "Jugades";
+            resources.ApplyResources(this.lblJugadesDesc, "lblJugadesDesc");
             this.lblJugadesDesc.TextAlign = System.Drawing.ContentAlignment.TopCenter;
             // 
             // lblExitsDesc
@@ -127,7 +128,7 @@ namespace WordleApp
             this.lblExitsDesc.Name = "lblExitsDesc";
             this.lblExitsDesc.Size = new System.Drawing.Size(79, 36);
             this.lblExitsDesc.TabIndex = 5;
-            this.lblExitsDesc.Text = "Èxits (%)";
+            resources.ApplyResources(this.lblExitsDesc, "lblExitsDesc");
             this.lblExitsDesc.TextAlign = System.Drawing.ContentAlignment.TopCenter;
             // 
             // lblRatxaActDesc
@@ -139,7 +140,7 @@ namespace WordleApp
             this.lblRatxaActDesc.Name = "lblRatxaActDesc";
             this.lblRatxaActDesc.Size = new System.Drawing.Size(79, 36);
             this.lblRatxaActDesc.TabIndex = 6;
-            this.lblRatxaActDesc.Text = "Ratxa Actual";
+            resources.ApplyResources(this.lblRatxaActDesc, "lblRatxaActDesc");
             this.lblRatxaActDesc.TextAlign = System.Drawing.ContentAlignment.TopCenter;
             // 
             // lblRatxaMaxDesc
@@ -151,7 +152,7 @@ namespace WordleApp
             this.lblRatxaMaxDesc.Name = "lblRatxaMaxDesc";
             this.lblRatxaMaxDesc.Size = new System.Drawing.Size(79, 36);
             this.lblRatxaMaxDesc.TabIndex = 7;
-            this.lblRatxaMaxDesc.Text = "Ratxa Màxima";
+            resources.ApplyResources(this.lblRatxaMaxDesc, "lblRatxaMaxDesc");
             this.lblRatxaMaxDesc.TextAlign = System.Drawing.ContentAlignment.TopCenter;
             // 
             // btnShare
@@ -164,7 +165,7 @@ namespace WordleApp
             this.btnShare.Name = "btnShare";
             this.btnShare.Size = new System.Drawing.Size(200, 40);
             this.btnShare.TabIndex = 2;
-            this.btnShare.Text = "COMPARTIR";
+            resources.ApplyResources(this.btnShare, "btnShare");
             this.btnShare.UseVisualStyleBackColor = false;
             this.btnShare.Click += new System.EventHandler(this.BtnShare_Click);
             // 
@@ -182,7 +183,7 @@ namespace WordleApp
             this.MinimizeBox = false;
             this.Name = "StatsForm";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
-            this.Text = "Estadístiques";
+            resources.ApplyResources(this, "$this");
             this.tlpStats.ResumeLayout(false);
             this.ResumeLayout(false);
 

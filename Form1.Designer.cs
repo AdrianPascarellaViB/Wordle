@@ -15,6 +15,7 @@ namespace WordleApp
 
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Form1));
             this.btnHelp = new System.Windows.Forms.Button();
             this.lblTitle = new System.Windows.Forms.Label();
             this.btnStats = new System.Windows.Forms.Button();
@@ -78,6 +79,14 @@ namespace WordleApp
             this.btnKb_N = new System.Windows.Forms.Button();
             this.btnKb_M = new System.Windows.Forms.Button();
             this.btnKb_BACK = new System.Windows.Forms.Button();
+            this.menuStrip = new System.Windows.Forms.MenuStrip();
+            this.mnuIdioma = new System.Windows.Forms.ToolStripMenuItem();
+            this.mnuCatala = new System.Windows.Forms.ToolStripMenuItem();
+            this.mnuCastella = new System.Windows.Forms.ToolStripMenuItem();
+            this.mnuAngles = new System.Windows.Forms.ToolStripMenuItem();
+            this.mnuFrances = new System.Windows.Forms.ToolStripMenuItem();
+            this.mnuAlemany = new System.Windows.Forms.ToolStripMenuItem();
+            this.menuStrip.SuspendLayout();
             this.SuspendLayout();
 
             // 
@@ -90,7 +99,7 @@ namespace WordleApp
             this.btnHelp.Name = "btnHelp";
             this.btnHelp.Size = new System.Drawing.Size(40, 40);
             this.btnHelp.TabIndex = 0;
-            this.btnHelp.Text = "?";
+            resources.ApplyResources(this.btnHelp, "btnHelp");
             this.btnHelp.UseVisualStyleBackColor = true;
             this.btnHelp.Click += new System.EventHandler(this.btnHelp_Click);
             // 
@@ -101,7 +110,7 @@ namespace WordleApp
             this.lblTitle.Name = "lblTitle";
             this.lblTitle.Size = new System.Drawing.Size(200, 40);
             this.lblTitle.TabIndex = 1;
-            this.lblTitle.Text = "WORDLE";
+            resources.ApplyResources(this.lblTitle, "lblTitle");
             this.lblTitle.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
             // btnStats
@@ -127,7 +136,7 @@ namespace WordleApp
             this.btnNewGame.Name = "btnNewGame";
             this.btnNewGame.Size = new System.Drawing.Size(110, 40);
             this.btnNewGame.TabIndex = 3;
-            this.btnNewGame.Text = "Nova Partida";
+            resources.ApplyResources(this.btnNewGame, "btnNewGame");
             this.btnNewGame.UseVisualStyleBackColor = false;
             this.btnNewGame.Click += new System.EventHandler(this.BtnNewGame_Click);
             // 
@@ -772,7 +781,7 @@ namespace WordleApp
             this.btnKb_ENTER.Size = new System.Drawing.Size(50, 45);
             this.btnKb_ENTER.TabIndex = 54;
             this.btnKb_ENTER.TabStop = false;
-            this.btnKb_ENTER.Text = "ENTER";
+            resources.ApplyResources(this.btnKb_ENTER, "btnKb_ENTER");
             this.btnKb_ENTER.UseVisualStyleBackColor = false;
             this.btnKb_ENTER.Click += new System.EventHandler(this.btnKb_ENTER_Click);
             // 
@@ -896,6 +905,51 @@ namespace WordleApp
             this.btnKb_BACK.UseVisualStyleBackColor = false;
             this.btnKb_BACK.Click += new System.EventHandler(this.btnKb_BACK_Click);
             // 
+            // menuStrip
+            // 
+            this.menuStrip.Items.AddRange(new System.Windows.Forms.ToolStripItem[] { this.mnuIdioma });
+            this.menuStrip.Location = new System.Drawing.Point(0, 0);
+            this.menuStrip.Name = "menuStrip";
+            this.menuStrip.Size = new System.Drawing.Size(500, 24);
+            this.menuStrip.TabIndex = 63;
+            resources.ApplyResources(this.menuStrip, "menuStrip");
+            // 
+            // mnuIdioma
+            // 
+            this.mnuIdioma.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] { this.mnuCatala, this.mnuCastella, this.mnuAngles, this.mnuFrances, this.mnuAlemany });
+            this.mnuIdioma.Name = "mnuIdioma";
+            resources.ApplyResources(this.mnuIdioma, "mnuIdioma");
+            // 
+            // mnuCatala
+            // 
+            this.mnuCatala.Name = "mnuCatala";
+            resources.ApplyResources(this.mnuCatala, "mnuCatala");
+            this.mnuCatala.Click += new System.EventHandler(this.mnuCatala_Click);
+            // 
+            // mnuCastella
+            // 
+            this.mnuCastella.Name = "mnuCastella";
+            resources.ApplyResources(this.mnuCastella, "mnuCastella");
+            this.mnuCastella.Click += new System.EventHandler(this.mnuCastella_Click);
+            // 
+            // mnuAngles
+            // 
+            this.mnuAngles.Name = "mnuAngles";
+            resources.ApplyResources(this.mnuAngles, "mnuAngles");
+            this.mnuAngles.Click += new System.EventHandler(this.mnuAngles_Click);
+            // 
+            // mnuFrances
+            // 
+            this.mnuFrances.Name = "mnuFrances";
+            resources.ApplyResources(this.mnuFrances, "mnuFrances");
+            this.mnuFrances.Click += new System.EventHandler(this.mnuFrances_Click);
+            // 
+            // mnuAlemany
+            // 
+            this.mnuAlemany.Name = "mnuAlemany";
+            resources.ApplyResources(this.mnuAlemany, "mnuAlemany");
+            this.mnuAlemany.Click += new System.EventHandler(this.mnuAlemany_Click);
+            // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 15F);
@@ -965,16 +1019,21 @@ namespace WordleApp
             this.Controls.Add(this.btnStats);
             this.Controls.Add(this.lblTitle);
             this.Controls.Add(this.btnHelp);
+            this.Controls.Add(this.menuStrip);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
             this.KeyPreview = true;
+            this.MainMenuStrip = this.menuStrip;
             this.MaximizeBox = false;
             this.Name = "Form1";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-            this.Text = "Wordle";
+            resources.ApplyResources(this, "$this");
             this.Shown += new System.EventHandler(this.Form1_Shown);
             this.KeyDown += new System.Windows.Forms.KeyEventHandler(this.Form1_KeyDown);
             this.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.Form1_KeyPress);
+            this.menuStrip.ResumeLayout(false);
+            this.menuStrip.PerformLayout();
             this.ResumeLayout(false);
+            this.PerformLayout();
 
         }
 
@@ -1041,5 +1100,12 @@ namespace WordleApp
         private System.Windows.Forms.Button btnKb_N;
         private System.Windows.Forms.Button btnKb_M;
         private System.Windows.Forms.Button btnKb_BACK;
+        private System.Windows.Forms.MenuStrip menuStrip;
+        private System.Windows.Forms.ToolStripMenuItem mnuIdioma;
+        private System.Windows.Forms.ToolStripMenuItem mnuCatala;
+        private System.Windows.Forms.ToolStripMenuItem mnuCastella;
+        private System.Windows.Forms.ToolStripMenuItem mnuAngles;
+        private System.Windows.Forms.ToolStripMenuItem mnuFrances;
+        private System.Windows.Forms.ToolStripMenuItem mnuAlemany;
     }
 }

@@ -1,4 +1,4 @@
-﻿<Project Sdk="Microsoft.NET.Sdk">
+<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
     <OutputType>WinExe</OutputType>
@@ -7,5 +7,80 @@
     <UseWindowsForms>true</UseWindowsForms>
     <ImplicitUsings>enable</ImplicitUsings>
   </PropertyGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Update="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Update="Form1.es.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Update="Form1.en.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Update="Form1.fr.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Update="Form1.de.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+
+    <EmbeddedResource Update="HelpForm.resx">
+      <DependentUpon>HelpForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Update="HelpForm.es.resx">
+      <DependentUpon>HelpForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Update="HelpForm.en.resx">
+      <DependentUpon>HelpForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Update="HelpForm.fr.resx">
+      <DependentUpon>HelpForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Update="HelpForm.de.resx">
+      <DependentUpon>HelpForm.cs</DependentUpon>
+    </EmbeddedResource>
+
+    <EmbeddedResource Update="StatsForm.resx">
+      <DependentUpon>StatsForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Update="StatsForm.es.resx">
+      <DependentUpon>StatsForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Update="StatsForm.en.resx">
+      <DependentUpon>StatsForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Update="StatsForm.fr.resx">
+      <DependentUpon>StatsForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Update="StatsForm.de.resx">
+      <DependentUpon>StatsForm.cs</DependentUpon>
+    </EmbeddedResource>
+
+    <EmbeddedResource Update="InputWordForm.resx">
+      <DependentUpon>InputWordForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Update="InputWordForm.es.resx">
+      <DependentUpon>InputWordForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Update="InputWordForm.en.resx">
+      <DependentUpon>InputWordForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Update="InputWordForm.fr.resx">
+      <DependentUpon>InputWordForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Update="InputWordForm.de.resx">
+      <DependentUpon>InputWordForm.cs</DependentUpon>
+    </EmbeddedResource>
+
+    <EmbeddedResource Update="Strings.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Strings.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Update="Strings.es.resx" />
+    <EmbeddedResource Update="Strings.en.resx" />
+    <EmbeddedResource Update="Strings.fr.resx" />
+    <EmbeddedResource Update="Strings.de.resx" />
+  </ItemGroup>
 
 </Project>
