@@ -175,8 +175,11 @@ namespace WordleApp
                 ChangeLanguage(langForm.SelectedCulture);
             }
 
-            // Inicia una nueva partida al abrir
-            BtnNewGame_Click(this, EventArgs.Empty);
+            // Inicia una nueva partida al abrir. Forçat fins que s'introdueixi una paraula.
+            while (!game.IsInitialized)
+            {
+                BtnNewGame_Click(this, EventArgs.Empty);
+            }
         }
 
         private void btnHelp_Click(object? sender, EventArgs e)
@@ -193,7 +196,7 @@ namespace WordleApp
         {
             this.ActiveControl = null; // Quitar el foco de este botón
 
-            if (game != null && !game.IsGameOver && game.CurrentAttempt > 0)
+            if (game != null && game.IsInitialized && !game.IsGameOver && game.CurrentAttempt > 0)
             {
                 var res = MessageBox.Show(
                     rm.GetString("ConfirmDiscard") ?? "Hi ha una partida en curs. Vols descartar-la?",
@@ -311,7 +314,7 @@ namespace WordleApp
         {
             this.ActiveControl = null;
 
-            if (game.IsGameOver) return;
+            if (!game.IsInitialized || game.IsGameOver) return;
 
             if (key == "ENTER")
             {

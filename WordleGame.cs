@@ -45,6 +45,7 @@ namespace WordleApp
         public bool IsGameWon { get; private set; }
         public int CurrentAttempt => guesses.Count;
         public string CurrentGuess => currentGuess;
+        public bool IsInitialized => !string.IsNullOrEmpty(targetWord) && targetWord.Length == WordLength;
 
         public WordleGame(GameStats sharedStats)
         {
