@@ -64,12 +64,34 @@ namespace WordleApp
         // =============================================
         private void ChangeLanguage(string cultureCode)
         {
+            // 1. Guardar l'estat actual de la graella i el teclat
+            string[,] savedText = new string[6, 5];
+            Color[,] savedBack = new Color[6, 5];
+            Color[,] savedFore = new Color[6, 5];
+            for (int r = 0; r < 6; r++)
+            {
+                for (int c = 0; c < 5; c++)
+                {
+                    savedText[r, c] = gridLabels[r, c].Text;
+                    savedBack[r, c] = gridLabels[r, c].BackColor;
+                    savedFore[r, c] = gridLabels[r, c].ForeColor;
+                }
+            }
+
+            Dictionary<char, Color> savedKbBack = new Dictionary<char, Color>();
+            Dictionary<char, Color> savedKbFore = new Dictionary<char, Color>();
+            foreach (var kvp in keyboardButtons)
+            {
+                savedKbBack[kvp.Key] = kvp.Value.BackColor;
+                savedKbFore[kvp.Key] = kvp.Value.ForeColor;
+            }
+
+            // 2. Canviar la cultura i recarregar la UI
             Thread.CurrentThread.CurrentUICulture = new CultureInfo(cultureCode);
-            // Recarregar el formulari
             this.Controls.Clear();
             InitializeComponent();
 
-            // Reinicialitzar la matriu de labels i el teclat
+            // 3. Reinicialitzar la matriu de labels i el teclat
             gridLabels = new Label[6, 5] {
                 { lblGrid_0_0, lblGrid_0_1, lblGrid_0_2, lblGrid_0_3, lblGrid_0_4 },
                 { lblGrid_1_0, lblGrid_1_1, lblGrid_1_2, lblGrid_1_3, lblGrid_1_4 },
@@ -92,7 +114,28 @@ namespace WordleApp
             keyboardButtons.Add('V', btnKb_V); keyboardButtons.Add('B', btnKb_B); keyboardButtons.Add('N', btnKb_N);
             keyboardButtons.Add('M', btnKb_M);
 
-            // Actualitzar el ResourceManager per als nous missatges
+            // 4. Restaurar l'estat guardat de la graella
+            for (int r = 0; r < 6; r++)
+            {
+                for (int c = 0; c < 5; c++)
+                {
+                    gridLabels[r, c].Text = savedText[r, c];
+                    gridLabels[r, c].BackColor = savedBack[r, c];
+                    gridLabels[r, c].ForeColor = savedFore[r, c];
+                }
+            }
+
+            // 5. Restaurar l'estat guardat del teclat
+            foreach (var kvp in keyboardButtons)
+            {
+                if (savedKbBack.ContainsKey(kvp.Key))
+                {
+                    kvp.Value.BackColor = savedKbBack[kvp.Key];
+                    kvp.Value.ForeColor = savedKbFore[kvp.Key];
+                }
+            }
+
+            // 6. Actualitzar el ResourceManager per als nous missatges
             rm = new ResourceManager("WordleApp.Strings", typeof(Form1).Assembly);
         }
 
