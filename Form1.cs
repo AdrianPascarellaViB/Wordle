@@ -125,6 +125,13 @@ namespace WordleApp
 
         private void Form1_Shown(object? sender, EventArgs e)
         {
+            // Mostrar selecció d'idioma a l'inici
+            LanguageSelectForm langForm = new LanguageSelectForm();
+            if (langForm.ShowDialog(this) == DialogResult.OK)
+            {
+                ChangeLanguage(langForm.SelectedCulture);
+            }
+
             // Inicia una nueva partida al abrir
             BtnNewGame_Click(this, EventArgs.Empty);
         }

@@ -95,7 +95,7 @@ namespace WordleApp
             this.btnHelp.FlatAppearance.BorderSize = 0;
             this.btnHelp.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnHelp.Font = new System.Drawing.Font("Arial", 14F, System.Drawing.FontStyle.Bold);
-            this.btnHelp.Location = new System.Drawing.Point(20, 10);
+            this.btnHelp.Location = new System.Drawing.Point(20, 34);
             this.btnHelp.Name = "btnHelp";
             this.btnHelp.Size = new System.Drawing.Size(40, 40);
             this.btnHelp.TabIndex = 0;
@@ -106,7 +106,7 @@ namespace WordleApp
             // lblTitle
             // 
             this.lblTitle.Font = new System.Drawing.Font("Arial", 24F, System.Drawing.FontStyle.Bold);
-            this.lblTitle.Location = new System.Drawing.Point(140, 10);
+            this.lblTitle.Location = new System.Drawing.Point(140, 34);
             this.lblTitle.Name = "lblTitle";
             this.lblTitle.Size = new System.Drawing.Size(200, 40);
             this.lblTitle.TabIndex = 1;
@@ -118,7 +118,7 @@ namespace WordleApp
             this.btnStats.FlatAppearance.BorderSize = 0;
             this.btnStats.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnStats.Font = new System.Drawing.Font("Arial", 14F);
-            this.btnStats.Location = new System.Drawing.Point(420, 10);
+            this.btnStats.Location = new System.Drawing.Point(420, 34);
             this.btnStats.Name = "btnStats";
             this.btnStats.Size = new System.Drawing.Size(40, 40);
             this.btnStats.TabIndex = 2;
@@ -132,7 +132,7 @@ namespace WordleApp
             this.btnNewGame.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnNewGame.Font = new System.Drawing.Font("Arial", 10F, System.Drawing.FontStyle.Bold);
             this.btnNewGame.ForeColor = System.Drawing.Color.White;
-            this.btnNewGame.Location = new System.Drawing.Point(20, 60);
+            this.btnNewGame.Location = new System.Drawing.Point(20, 84);
             this.btnNewGame.Name = "btnNewGame";
             this.btnNewGame.Size = new System.Drawing.Size(110, 40);
             this.btnNewGame.TabIndex = 3;
@@ -145,7 +145,7 @@ namespace WordleApp
             this.lblGrid_0_0.BackColor = System.Drawing.Color.White;
             this.lblGrid_0_0.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.lblGrid_0_0.Font = new System.Drawing.Font("Arial", 22F, System.Drawing.FontStyle.Bold);
-            this.lblGrid_0_0.Location = new System.Drawing.Point(110, 120);
+            this.lblGrid_0_0.Location = new System.Drawing.Point(110, 144);
             this.lblGrid_0_0.Name = "lblGrid_0_0";
             this.lblGrid_0_0.Size = new System.Drawing.Size(50, 50);
             this.lblGrid_0_0.TabIndex = 4;
@@ -156,7 +156,7 @@ namespace WordleApp
             this.lblGrid_0_1.BackColor = System.Drawing.Color.White;
             this.lblGrid_0_1.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.lblGrid_0_1.Font = new System.Drawing.Font("Arial", 22F, System.Drawing.FontStyle.Bold);
-            this.lblGrid_0_1.Location = new System.Drawing.Point(165, 120);
+            this.lblGrid_0_1.Location = new System.Drawing.Point(165, 144);
             this.lblGrid_0_1.Name = "lblGrid_0_1";
             this.lblGrid_0_1.Size = new System.Drawing.Size(50, 50);
             this.lblGrid_0_1.TabIndex = 5;
@@ -167,7 +167,7 @@ namespace WordleApp
             this.lblGrid_0_2.BackColor = System.Drawing.Color.White;
             this.lblGrid_0_2.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.lblGrid_0_2.Font = new System.Drawing.Font("Arial", 22F, System.Drawing.FontStyle.Bold);
-            this.lblGrid_0_2.Location = new System.Drawing.Point(220, 120);
+            this.lblGrid_0_2.Location = new System.Drawing.Point(220, 144);
             this.lblGrid_0_2.Name = "lblGrid_0_2";
             this.lblGrid_0_2.Size = new System.Drawing.Size(50, 50);
             this.lblGrid_0_2.TabIndex = 6;
@@ -178,7 +178,7 @@ namespace WordleApp
             this.lblGrid_0_3.BackColor = System.Drawing.Color.White;
             this.lblGrid_0_3.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.lblGrid_0_3.Font = new System.Drawing.Font("Arial", 22F, System.Drawing.FontStyle.Bold);
-            this.lblGrid_0_3.Location = new System.Drawing.Point(275, 120);
+            this.lblGrid_0_3.Location = new System.Drawing.Point(275, 144);
             this.lblGrid_0_3.Name = "lblGrid_0_3";
             this.lblGrid_0_3.Size = new System.Drawing.Size(50, 50);
             this.lblGrid_0_3.TabIndex = 7;
@@ -189,7 +189,7 @@ namespace WordleApp
             this.lblGrid_0_4.BackColor = System.Drawing.Color.White;
             this.lblGrid_0_4.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.lblGrid_0_4.Font = new System.Drawing.Font("Arial", 22F, System.Drawing.FontStyle.Bold);
-            this.lblGrid_0_4.Location = new System.Drawing.Point(330, 120);
+            this.lblGrid_0_4.Location = new System.Drawing.Point(330, 144);
             this.lblGrid_0_4.Name = "lblGrid_0_4";
             this.lblGrid_0_4.Size = new System.Drawing.Size(50, 50);
             this.lblGrid_0_4.TabIndex = 8;
@@ -200,7 +200,7 @@ namespace WordleApp
             this.lblGrid_1_0.BackColor = System.Drawing.Color.White;
             this.lblGrid_1_0.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.lblGrid_1_0.Font = new System.Drawing.Font("Arial", 22F, System.Drawing.FontStyle.Bold);
-            this.lblGrid_1_0.Location = new System.Drawing.Point(110, 175);
+            this.lblGrid_1_0.Location = new System.Drawing.Point(110, 199);
             this.lblGrid_1_0.Name = "lblGrid_1_0";
             this.lblGrid_1_0.Size = new System.Drawing.Size(50, 50);
             this.lblGrid_1_0.TabIndex = 9;
@@ -211,7 +211,7 @@ namespace WordleApp
             this.lblGrid_1_1.BackColor = System.Drawing.Color.White;
             this.lblGrid_1_1.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.lblGrid_1_1.Font = new System.Drawing.Font("Arial", 22F, System.Drawing.FontStyle.Bold);
-            this.lblGrid_1_1.Location = new System.Drawing.Point(165, 175);
+            this.lblGrid_1_1.Location = new System.Drawing.Point(165, 199);
             this.lblGrid_1_1.Name = "lblGrid_1_1";
             this.lblGrid_1_1.Size = new System.Drawing.Size(50, 50);
             this.lblGrid_1_1.TabIndex = 10;
@@ -222,7 +222,7 @@ namespace WordleApp
             this.lblGrid_1_2.BackColor = System.Drawing.Color.White;
             this.lblGrid_1_2.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.lblGrid_1_2.Font = new System.Drawing.Font("Arial", 22F, System.Drawing.FontStyle.Bold);
-            this.lblGrid_1_2.Location = new System.Drawing.Point(220, 175);
+            this.lblGrid_1_2.Location = new System.Drawing.Point(220, 199);
             this.lblGrid_1_2.Name = "lblGrid_1_2";
             this.lblGrid_1_2.Size = new System.Drawing.Size(50, 50);
             this.lblGrid_1_2.TabIndex = 11;
@@ -233,7 +233,7 @@ namespace WordleApp
             this.lblGrid_1_3.BackColor = System.Drawing.Color.White;
             this.lblGrid_1_3.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.lblGrid_1_3.Font = new System.Drawing.Font("Arial", 22F, System.Drawing.FontStyle.Bold);
-            this.lblGrid_1_3.Location = new System.Drawing.Point(275, 175);
+            this.lblGrid_1_3.Location = new System.Drawing.Point(275, 199);
             this.lblGrid_1_3.Name = "lblGrid_1_3";
             this.lblGrid_1_3.Size = new System.Drawing.Size(50, 50);
             this.lblGrid_1_3.TabIndex = 12;
@@ -244,7 +244,7 @@ namespace WordleApp
             this.lblGrid_1_4.BackColor = System.Drawing.Color.White;
             this.lblGrid_1_4.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.lblGrid_1_4.Font = new System.Drawing.Font("Arial", 22F, System.Drawing.FontStyle.Bold);
-            this.lblGrid_1_4.Location = new System.Drawing.Point(330, 175);
+            this.lblGrid_1_4.Location = new System.Drawing.Point(330, 199);
             this.lblGrid_1_4.Name = "lblGrid_1_4";
             this.lblGrid_1_4.Size = new System.Drawing.Size(50, 50);
             this.lblGrid_1_4.TabIndex = 13;
@@ -255,7 +255,7 @@ namespace WordleApp
             this.lblGrid_2_0.BackColor = System.Drawing.Color.White;
             this.lblGrid_2_0.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.lblGrid_2_0.Font = new System.Drawing.Font("Arial", 22F, System.Drawing.FontStyle.Bold);
-            this.lblGrid_2_0.Location = new System.Drawing.Point(110, 230);
+            this.lblGrid_2_0.Location = new System.Drawing.Point(110, 254);
             this.lblGrid_2_0.Name = "lblGrid_2_0";
             this.lblGrid_2_0.Size = new System.Drawing.Size(50, 50);
             this.lblGrid_2_0.TabIndex = 14;
@@ -266,7 +266,7 @@ namespace WordleApp
             this.lblGrid_2_1.BackColor = System.Drawing.Color.White;
             this.lblGrid_2_1.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.lblGrid_2_1.Font = new System.Drawing.Font("Arial", 22F, System.Drawing.FontStyle.Bold);
-            this.lblGrid_2_1.Location = new System.Drawing.Point(165, 230);
+            this.lblGrid_2_1.Location = new System.Drawing.Point(165, 254);
             this.lblGrid_2_1.Name = "lblGrid_2_1";
             this.lblGrid_2_1.Size = new System.Drawing.Size(50, 50);
             this.lblGrid_2_1.TabIndex = 15;
@@ -277,7 +277,7 @@ namespace WordleApp
             this.lblGrid_2_2.BackColor = System.Drawing.Color.White;
             this.lblGrid_2_2.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.lblGrid_2_2.Font = new System.Drawing.Font("Arial", 22F, System.Drawing.FontStyle.Bold);
-            this.lblGrid_2_2.Location = new System.Drawing.Point(220, 230);
+            this.lblGrid_2_2.Location = new System.Drawing.Point(220, 254);
             this.lblGrid_2_2.Name = "lblGrid_2_2";
             this.lblGrid_2_2.Size = new System.Drawing.Size(50, 50);
             this.lblGrid_2_2.TabIndex = 16;
@@ -288,7 +288,7 @@ namespace WordleApp
             this.lblGrid_2_3.BackColor = System.Drawing.Color.White;
             this.lblGrid_2_3.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.lblGrid_2_3.Font = new System.Drawing.Font("Arial", 22F, System.Drawing.FontStyle.Bold);
-            this.lblGrid_2_3.Location = new System.Drawing.Point(275, 230);
+            this.lblGrid_2_3.Location = new System.Drawing.Point(275, 254);
             this.lblGrid_2_3.Name = "lblGrid_2_3";
             this.lblGrid_2_3.Size = new System.Drawing.Size(50, 50);
             this.lblGrid_2_3.TabIndex = 17;
@@ -299,7 +299,7 @@ namespace WordleApp
             this.lblGrid_2_4.BackColor = System.Drawing.Color.White;
             this.lblGrid_2_4.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.lblGrid_2_4.Font = new System.Drawing.Font("Arial", 22F, System.Drawing.FontStyle.Bold);
-            this.lblGrid_2_4.Location = new System.Drawing.Point(330, 230);
+            this.lblGrid_2_4.Location = new System.Drawing.Point(330, 254);
             this.lblGrid_2_4.Name = "lblGrid_2_4";
             this.lblGrid_2_4.Size = new System.Drawing.Size(50, 50);
             this.lblGrid_2_4.TabIndex = 18;
@@ -310,7 +310,7 @@ namespace WordleApp
             this.lblGrid_3_0.BackColor = System.Drawing.Color.White;
             this.lblGrid_3_0.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.lblGrid_3_0.Font = new System.Drawing.Font("Arial", 22F, System.Drawing.FontStyle.Bold);
-            this.lblGrid_3_0.Location = new System.Drawing.Point(110, 285);
+            this.lblGrid_3_0.Location = new System.Drawing.Point(110, 309);
             this.lblGrid_3_0.Name = "lblGrid_3_0";
             this.lblGrid_3_0.Size = new System.Drawing.Size(50, 50);
             this.lblGrid_3_0.TabIndex = 19;
@@ -321,7 +321,7 @@ namespace WordleApp
             this.lblGrid_3_1.BackColor = System.Drawing.Color.White;
             this.lblGrid_3_1.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.lblGrid_3_1.Font = new System.Drawing.Font("Arial", 22F, System.Drawing.FontStyle.Bold);
-            this.lblGrid_3_1.Location = new System.Drawing.Point(165, 285);
+            this.lblGrid_3_1.Location = new System.Drawing.Point(165, 309);
             this.lblGrid_3_1.Name = "lblGrid_3_1";
             this.lblGrid_3_1.Size = new System.Drawing.Size(50, 50);
             this.lblGrid_3_1.TabIndex = 20;
@@ -332,7 +332,7 @@ namespace WordleApp
             this.lblGrid_3_2.BackColor = System.Drawing.Color.White;
             this.lblGrid_3_2.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.lblGrid_3_2.Font = new System.Drawing.Font("Arial", 22F, System.Drawing.FontStyle.Bold);
-            this.lblGrid_3_2.Location = new System.Drawing.Point(220, 285);
+            this.lblGrid_3_2.Location = new System.Drawing.Point(220, 309);
             this.lblGrid_3_2.Name = "lblGrid_3_2";
             this.lblGrid_3_2.Size = new System.Drawing.Size(50, 50);
             this.lblGrid_3_2.TabIndex = 21;
@@ -343,7 +343,7 @@ namespace WordleApp
             this.lblGrid_3_3.BackColor = System.Drawing.Color.White;
             this.lblGrid_3_3.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.lblGrid_3_3.Font = new System.Drawing.Font("Arial", 22F, System.Drawing.FontStyle.Bold);
-            this.lblGrid_3_3.Location = new System.Drawing.Point(275, 285);
+            this.lblGrid_3_3.Location = new System.Drawing.Point(275, 309);
             this.lblGrid_3_3.Name = "lblGrid_3_3";
             this.lblGrid_3_3.Size = new System.Drawing.Size(50, 50);
             this.lblGrid_3_3.TabIndex = 22;
@@ -354,7 +354,7 @@ namespace WordleApp
             this.lblGrid_3_4.BackColor = System.Drawing.Color.White;
             this.lblGrid_3_4.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.lblGrid_3_4.Font = new System.Drawing.Font("Arial", 22F, System.Drawing.FontStyle.Bold);
-            this.lblGrid_3_4.Location = new System.Drawing.Point(330, 285);
+            this.lblGrid_3_4.Location = new System.Drawing.Point(330, 309);
             this.lblGrid_3_4.Name = "lblGrid_3_4";
             this.lblGrid_3_4.Size = new System.Drawing.Size(50, 50);
             this.lblGrid_3_4.TabIndex = 23;
@@ -365,7 +365,7 @@ namespace WordleApp
             this.lblGrid_4_0.BackColor = System.Drawing.Color.White;
             this.lblGrid_4_0.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.lblGrid_4_0.Font = new System.Drawing.Font("Arial", 22F, System.Drawing.FontStyle.Bold);
-            this.lblGrid_4_0.Location = new System.Drawing.Point(110, 340);
+            this.lblGrid_4_0.Location = new System.Drawing.Point(110, 364);
             this.lblGrid_4_0.Name = "lblGrid_4_0";
             this.lblGrid_4_0.Size = new System.Drawing.Size(50, 50);
             this.lblGrid_4_0.TabIndex = 24;
@@ -376,7 +376,7 @@ namespace WordleApp
             this.lblGrid_4_1.BackColor = System.Drawing.Color.White;
             this.lblGrid_4_1.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.lblGrid_4_1.Font = new System.Drawing.Font("Arial", 22F, System.Drawing.FontStyle.Bold);
-            this.lblGrid_4_1.Location = new System.Drawing.Point(165, 340);
+            this.lblGrid_4_1.Location = new System.Drawing.Point(165, 364);
             this.lblGrid_4_1.Name = "lblGrid_4_1";
             this.lblGrid_4_1.Size = new System.Drawing.Size(50, 50);
             this.lblGrid_4_1.TabIndex = 25;
@@ -387,7 +387,7 @@ namespace WordleApp
             this.lblGrid_4_2.BackColor = System.Drawing.Color.White;
             this.lblGrid_4_2.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.lblGrid_4_2.Font = new System.Drawing.Font("Arial", 22F, System.Drawing.FontStyle.Bold);
-            this.lblGrid_4_2.Location = new System.Drawing.Point(220, 340);
+            this.lblGrid_4_2.Location = new System.Drawing.Point(220, 364);
             this.lblGrid_4_2.Name = "lblGrid_4_2";
             this.lblGrid_4_2.Size = new System.Drawing.Size(50, 50);
             this.lblGrid_4_2.TabIndex = 26;
@@ -398,7 +398,7 @@ namespace WordleApp
             this.lblGrid_4_3.BackColor = System.Drawing.Color.White;
             this.lblGrid_4_3.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.lblGrid_4_3.Font = new System.Drawing.Font("Arial", 22F, System.Drawing.FontStyle.Bold);
-            this.lblGrid_4_3.Location = new System.Drawing.Point(275, 340);
+            this.lblGrid_4_3.Location = new System.Drawing.Point(275, 364);
             this.lblGrid_4_3.Name = "lblGrid_4_3";
             this.lblGrid_4_3.Size = new System.Drawing.Size(50, 50);
             this.lblGrid_4_3.TabIndex = 27;
@@ -409,7 +409,7 @@ namespace WordleApp
             this.lblGrid_4_4.BackColor = System.Drawing.Color.White;
             this.lblGrid_4_4.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.lblGrid_4_4.Font = new System.Drawing.Font("Arial", 22F, System.Drawing.FontStyle.Bold);
-            this.lblGrid_4_4.Location = new System.Drawing.Point(330, 340);
+            this.lblGrid_4_4.Location = new System.Drawing.Point(330, 364);
             this.lblGrid_4_4.Name = "lblGrid_4_4";
             this.lblGrid_4_4.Size = new System.Drawing.Size(50, 50);
             this.lblGrid_4_4.TabIndex = 28;
@@ -420,7 +420,7 @@ namespace WordleApp
             this.lblGrid_5_0.BackColor = System.Drawing.Color.White;
             this.lblGrid_5_0.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.lblGrid_5_0.Font = new System.Drawing.Font("Arial", 22F, System.Drawing.FontStyle.Bold);
-            this.lblGrid_5_0.Location = new System.Drawing.Point(110, 395);
+            this.lblGrid_5_0.Location = new System.Drawing.Point(110, 419);
             this.lblGrid_5_0.Name = "lblGrid_5_0";
             this.lblGrid_5_0.Size = new System.Drawing.Size(50, 50);
             this.lblGrid_5_0.TabIndex = 29;
@@ -431,7 +431,7 @@ namespace WordleApp
             this.lblGrid_5_1.BackColor = System.Drawing.Color.White;
             this.lblGrid_5_1.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.lblGrid_5_1.Font = new System.Drawing.Font("Arial", 22F, System.Drawing.FontStyle.Bold);
-            this.lblGrid_5_1.Location = new System.Drawing.Point(165, 395);
+            this.lblGrid_5_1.Location = new System.Drawing.Point(165, 419);
             this.lblGrid_5_1.Name = "lblGrid_5_1";
             this.lblGrid_5_1.Size = new System.Drawing.Size(50, 50);
             this.lblGrid_5_1.TabIndex = 30;
@@ -442,7 +442,7 @@ namespace WordleApp
             this.lblGrid_5_2.BackColor = System.Drawing.Color.White;
             this.lblGrid_5_2.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.lblGrid_5_2.Font = new System.Drawing.Font("Arial", 22F, System.Drawing.FontStyle.Bold);
-            this.lblGrid_5_2.Location = new System.Drawing.Point(220, 395);
+            this.lblGrid_5_2.Location = new System.Drawing.Point(220, 419);
             this.lblGrid_5_2.Name = "lblGrid_5_2";
             this.lblGrid_5_2.Size = new System.Drawing.Size(50, 50);
             this.lblGrid_5_2.TabIndex = 31;
@@ -453,7 +453,7 @@ namespace WordleApp
             this.lblGrid_5_3.BackColor = System.Drawing.Color.White;
             this.lblGrid_5_3.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.lblGrid_5_3.Font = new System.Drawing.Font("Arial", 22F, System.Drawing.FontStyle.Bold);
-            this.lblGrid_5_3.Location = new System.Drawing.Point(275, 395);
+            this.lblGrid_5_3.Location = new System.Drawing.Point(275, 419);
             this.lblGrid_5_3.Name = "lblGrid_5_3";
             this.lblGrid_5_3.Size = new System.Drawing.Size(50, 50);
             this.lblGrid_5_3.TabIndex = 32;
@@ -464,7 +464,7 @@ namespace WordleApp
             this.lblGrid_5_4.BackColor = System.Drawing.Color.White;
             this.lblGrid_5_4.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.lblGrid_5_4.Font = new System.Drawing.Font("Arial", 22F, System.Drawing.FontStyle.Bold);
-            this.lblGrid_5_4.Location = new System.Drawing.Point(330, 395);
+            this.lblGrid_5_4.Location = new System.Drawing.Point(330, 419);
             this.lblGrid_5_4.Name = "lblGrid_5_4";
             this.lblGrid_5_4.Size = new System.Drawing.Size(50, 50);
             this.lblGrid_5_4.TabIndex = 33;
@@ -476,7 +476,7 @@ namespace WordleApp
             this.btnKb_Q.FlatAppearance.BorderSize = 0;
             this.btnKb_Q.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnKb_Q.Font = new System.Drawing.Font("Arial", 10F, System.Drawing.FontStyle.Bold);
-            this.btnKb_Q.Location = new System.Drawing.Point(52, 500);
+            this.btnKb_Q.Location = new System.Drawing.Point(52, 524);
             this.btnKb_Q.Name = "btnKb_Q";
             this.btnKb_Q.Size = new System.Drawing.Size(35, 45);
             this.btnKb_Q.TabIndex = 34;
@@ -491,7 +491,7 @@ namespace WordleApp
             this.btnKb_W.FlatAppearance.BorderSize = 0;
             this.btnKb_W.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnKb_W.Font = new System.Drawing.Font("Arial", 10F, System.Drawing.FontStyle.Bold);
-            this.btnKb_W.Location = new System.Drawing.Point(92, 500);
+            this.btnKb_W.Location = new System.Drawing.Point(92, 524);
             this.btnKb_W.Name = "btnKb_W";
             this.btnKb_W.Size = new System.Drawing.Size(35, 45);
             this.btnKb_W.TabIndex = 35;
@@ -506,7 +506,7 @@ namespace WordleApp
             this.btnKb_E.FlatAppearance.BorderSize = 0;
             this.btnKb_E.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnKb_E.Font = new System.Drawing.Font("Arial", 10F, System.Drawing.FontStyle.Bold);
-            this.btnKb_E.Location = new System.Drawing.Point(132, 500);
+            this.btnKb_E.Location = new System.Drawing.Point(132, 524);
             this.btnKb_E.Name = "btnKb_E";
             this.btnKb_E.Size = new System.Drawing.Size(35, 45);
             this.btnKb_E.TabIndex = 36;
@@ -521,7 +521,7 @@ namespace WordleApp
             this.btnKb_R.FlatAppearance.BorderSize = 0;
             this.btnKb_R.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnKb_R.Font = new System.Drawing.Font("Arial", 10F, System.Drawing.FontStyle.Bold);
-            this.btnKb_R.Location = new System.Drawing.Point(172, 500);
+            this.btnKb_R.Location = new System.Drawing.Point(172, 524);
             this.btnKb_R.Name = "btnKb_R";
             this.btnKb_R.Size = new System.Drawing.Size(35, 45);
             this.btnKb_R.TabIndex = 37;
@@ -536,7 +536,7 @@ namespace WordleApp
             this.btnKb_T.FlatAppearance.BorderSize = 0;
             this.btnKb_T.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnKb_T.Font = new System.Drawing.Font("Arial", 10F, System.Drawing.FontStyle.Bold);
-            this.btnKb_T.Location = new System.Drawing.Point(212, 500);
+            this.btnKb_T.Location = new System.Drawing.Point(212, 524);
             this.btnKb_T.Name = "btnKb_T";
             this.btnKb_T.Size = new System.Drawing.Size(35, 45);
             this.btnKb_T.TabIndex = 38;
@@ -551,7 +551,7 @@ namespace WordleApp
             this.btnKb_Y.FlatAppearance.BorderSize = 0;
             this.btnKb_Y.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnKb_Y.Font = new System.Drawing.Font("Arial", 10F, System.Drawing.FontStyle.Bold);
-            this.btnKb_Y.Location = new System.Drawing.Point(252, 500);
+            this.btnKb_Y.Location = new System.Drawing.Point(252, 524);
             this.btnKb_Y.Name = "btnKb_Y";
             this.btnKb_Y.Size = new System.Drawing.Size(35, 45);
             this.btnKb_Y.TabIndex = 39;
@@ -566,7 +566,7 @@ namespace WordleApp
             this.btnKb_U.FlatAppearance.BorderSize = 0;
             this.btnKb_U.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnKb_U.Font = new System.Drawing.Font("Arial", 10F, System.Drawing.FontStyle.Bold);
-            this.btnKb_U.Location = new System.Drawing.Point(292, 500);
+            this.btnKb_U.Location = new System.Drawing.Point(292, 524);
             this.btnKb_U.Name = "btnKb_U";
             this.btnKb_U.Size = new System.Drawing.Size(35, 45);
             this.btnKb_U.TabIndex = 40;
@@ -581,7 +581,7 @@ namespace WordleApp
             this.btnKb_I.FlatAppearance.BorderSize = 0;
             this.btnKb_I.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnKb_I.Font = new System.Drawing.Font("Arial", 10F, System.Drawing.FontStyle.Bold);
-            this.btnKb_I.Location = new System.Drawing.Point(332, 500);
+            this.btnKb_I.Location = new System.Drawing.Point(332, 524);
             this.btnKb_I.Name = "btnKb_I";
             this.btnKb_I.Size = new System.Drawing.Size(35, 45);
             this.btnKb_I.TabIndex = 41;
@@ -596,7 +596,7 @@ namespace WordleApp
             this.btnKb_O.FlatAppearance.BorderSize = 0;
             this.btnKb_O.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnKb_O.Font = new System.Drawing.Font("Arial", 10F, System.Drawing.FontStyle.Bold);
-            this.btnKb_O.Location = new System.Drawing.Point(372, 500);
+            this.btnKb_O.Location = new System.Drawing.Point(372, 524);
             this.btnKb_O.Name = "btnKb_O";
             this.btnKb_O.Size = new System.Drawing.Size(35, 45);
             this.btnKb_O.TabIndex = 42;
@@ -611,7 +611,7 @@ namespace WordleApp
             this.btnKb_P.FlatAppearance.BorderSize = 0;
             this.btnKb_P.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnKb_P.Font = new System.Drawing.Font("Arial", 10F, System.Drawing.FontStyle.Bold);
-            this.btnKb_P.Location = new System.Drawing.Point(412, 500);
+            this.btnKb_P.Location = new System.Drawing.Point(412, 524);
             this.btnKb_P.Name = "btnKb_P";
             this.btnKb_P.Size = new System.Drawing.Size(35, 45);
             this.btnKb_P.TabIndex = 43;
@@ -626,7 +626,7 @@ namespace WordleApp
             this.btnKb_A.FlatAppearance.BorderSize = 0;
             this.btnKb_A.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnKb_A.Font = new System.Drawing.Font("Arial", 10F, System.Drawing.FontStyle.Bold);
-            this.btnKb_A.Location = new System.Drawing.Point(52, 550);
+            this.btnKb_A.Location = new System.Drawing.Point(52, 574);
             this.btnKb_A.Name = "btnKb_A";
             this.btnKb_A.Size = new System.Drawing.Size(35, 45);
             this.btnKb_A.TabIndex = 44;
@@ -641,7 +641,7 @@ namespace WordleApp
             this.btnKb_S.FlatAppearance.BorderSize = 0;
             this.btnKb_S.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnKb_S.Font = new System.Drawing.Font("Arial", 10F, System.Drawing.FontStyle.Bold);
-            this.btnKb_S.Location = new System.Drawing.Point(92, 550);
+            this.btnKb_S.Location = new System.Drawing.Point(92, 574);
             this.btnKb_S.Name = "btnKb_S";
             this.btnKb_S.Size = new System.Drawing.Size(35, 45);
             this.btnKb_S.TabIndex = 45;
@@ -656,7 +656,7 @@ namespace WordleApp
             this.btnKb_D.FlatAppearance.BorderSize = 0;
             this.btnKb_D.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnKb_D.Font = new System.Drawing.Font("Arial", 10F, System.Drawing.FontStyle.Bold);
-            this.btnKb_D.Location = new System.Drawing.Point(132, 550);
+            this.btnKb_D.Location = new System.Drawing.Point(132, 574);
             this.btnKb_D.Name = "btnKb_D";
             this.btnKb_D.Size = new System.Drawing.Size(35, 45);
             this.btnKb_D.TabIndex = 46;
@@ -671,7 +671,7 @@ namespace WordleApp
             this.btnKb_F.FlatAppearance.BorderSize = 0;
             this.btnKb_F.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnKb_F.Font = new System.Drawing.Font("Arial", 10F, System.Drawing.FontStyle.Bold);
-            this.btnKb_F.Location = new System.Drawing.Point(172, 550);
+            this.btnKb_F.Location = new System.Drawing.Point(172, 574);
             this.btnKb_F.Name = "btnKb_F";
             this.btnKb_F.Size = new System.Drawing.Size(35, 45);
             this.btnKb_F.TabIndex = 47;
@@ -686,7 +686,7 @@ namespace WordleApp
             this.btnKb_G.FlatAppearance.BorderSize = 0;
             this.btnKb_G.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnKb_G.Font = new System.Drawing.Font("Arial", 10F, System.Drawing.FontStyle.Bold);
-            this.btnKb_G.Location = new System.Drawing.Point(212, 550);
+            this.btnKb_G.Location = new System.Drawing.Point(212, 574);
             this.btnKb_G.Name = "btnKb_G";
             this.btnKb_G.Size = new System.Drawing.Size(35, 45);
             this.btnKb_G.TabIndex = 48;
@@ -701,7 +701,7 @@ namespace WordleApp
             this.btnKb_H.FlatAppearance.BorderSize = 0;
             this.btnKb_H.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnKb_H.Font = new System.Drawing.Font("Arial", 10F, System.Drawing.FontStyle.Bold);
-            this.btnKb_H.Location = new System.Drawing.Point(252, 550);
+            this.btnKb_H.Location = new System.Drawing.Point(252, 574);
             this.btnKb_H.Name = "btnKb_H";
             this.btnKb_H.Size = new System.Drawing.Size(35, 45);
             this.btnKb_H.TabIndex = 49;
@@ -716,7 +716,7 @@ namespace WordleApp
             this.btnKb_J.FlatAppearance.BorderSize = 0;
             this.btnKb_J.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnKb_J.Font = new System.Drawing.Font("Arial", 10F, System.Drawing.FontStyle.Bold);
-            this.btnKb_J.Location = new System.Drawing.Point(292, 550);
+            this.btnKb_J.Location = new System.Drawing.Point(292, 574);
             this.btnKb_J.Name = "btnKb_J";
             this.btnKb_J.Size = new System.Drawing.Size(35, 45);
             this.btnKb_J.TabIndex = 50;
@@ -731,7 +731,7 @@ namespace WordleApp
             this.btnKb_K.FlatAppearance.BorderSize = 0;
             this.btnKb_K.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnKb_K.Font = new System.Drawing.Font("Arial", 10F, System.Drawing.FontStyle.Bold);
-            this.btnKb_K.Location = new System.Drawing.Point(332, 550);
+            this.btnKb_K.Location = new System.Drawing.Point(332, 574);
             this.btnKb_K.Name = "btnKb_K";
             this.btnKb_K.Size = new System.Drawing.Size(35, 45);
             this.btnKb_K.TabIndex = 51;
@@ -746,7 +746,7 @@ namespace WordleApp
             this.btnKb_L.FlatAppearance.BorderSize = 0;
             this.btnKb_L.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnKb_L.Font = new System.Drawing.Font("Arial", 10F, System.Drawing.FontStyle.Bold);
-            this.btnKb_L.Location = new System.Drawing.Point(372, 550);
+            this.btnKb_L.Location = new System.Drawing.Point(372, 574);
             this.btnKb_L.Name = "btnKb_L";
             this.btnKb_L.Size = new System.Drawing.Size(35, 45);
             this.btnKb_L.TabIndex = 52;
@@ -761,7 +761,7 @@ namespace WordleApp
             this.btnKb_C_cedilla.FlatAppearance.BorderSize = 0;
             this.btnKb_C_cedilla.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnKb_C_cedilla.Font = new System.Drawing.Font("Arial", 10F, System.Drawing.FontStyle.Bold);
-            this.btnKb_C_cedilla.Location = new System.Drawing.Point(412, 550);
+            this.btnKb_C_cedilla.Location = new System.Drawing.Point(412, 574);
             this.btnKb_C_cedilla.Name = "btnKb_C_cedilla";
             this.btnKb_C_cedilla.Size = new System.Drawing.Size(35, 45);
             this.btnKb_C_cedilla.TabIndex = 53;
@@ -776,7 +776,7 @@ namespace WordleApp
             this.btnKb_ENTER.FlatAppearance.BorderSize = 0;
             this.btnKb_ENTER.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnKb_ENTER.Font = new System.Drawing.Font("Arial", 10F, System.Drawing.FontStyle.Bold);
-            this.btnKb_ENTER.Location = new System.Drawing.Point(42, 600);
+            this.btnKb_ENTER.Location = new System.Drawing.Point(42, 624);
             this.btnKb_ENTER.Name = "btnKb_ENTER";
             this.btnKb_ENTER.Size = new System.Drawing.Size(50, 45);
             this.btnKb_ENTER.TabIndex = 54;
@@ -791,7 +791,7 @@ namespace WordleApp
             this.btnKb_Z.FlatAppearance.BorderSize = 0;
             this.btnKb_Z.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnKb_Z.Font = new System.Drawing.Font("Arial", 10F, System.Drawing.FontStyle.Bold);
-            this.btnKb_Z.Location = new System.Drawing.Point(97, 600);
+            this.btnKb_Z.Location = new System.Drawing.Point(97, 624);
             this.btnKb_Z.Name = "btnKb_Z";
             this.btnKb_Z.Size = new System.Drawing.Size(35, 45);
             this.btnKb_Z.TabIndex = 55;
@@ -806,7 +806,7 @@ namespace WordleApp
             this.btnKb_X.FlatAppearance.BorderSize = 0;
             this.btnKb_X.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnKb_X.Font = new System.Drawing.Font("Arial", 10F, System.Drawing.FontStyle.Bold);
-            this.btnKb_X.Location = new System.Drawing.Point(137, 600);
+            this.btnKb_X.Location = new System.Drawing.Point(137, 624);
             this.btnKb_X.Name = "btnKb_X";
             this.btnKb_X.Size = new System.Drawing.Size(35, 45);
             this.btnKb_X.TabIndex = 56;
@@ -821,7 +821,7 @@ namespace WordleApp
             this.btnKb_C.FlatAppearance.BorderSize = 0;
             this.btnKb_C.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnKb_C.Font = new System.Drawing.Font("Arial", 10F, System.Drawing.FontStyle.Bold);
-            this.btnKb_C.Location = new System.Drawing.Point(177, 600);
+            this.btnKb_C.Location = new System.Drawing.Point(177, 624);
             this.btnKb_C.Name = "btnKb_C";
             this.btnKb_C.Size = new System.Drawing.Size(35, 45);
             this.btnKb_C.TabIndex = 57;
@@ -836,7 +836,7 @@ namespace WordleApp
             this.btnKb_V.FlatAppearance.BorderSize = 0;
             this.btnKb_V.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnKb_V.Font = new System.Drawing.Font("Arial", 10F, System.Drawing.FontStyle.Bold);
-            this.btnKb_V.Location = new System.Drawing.Point(217, 600);
+            this.btnKb_V.Location = new System.Drawing.Point(217, 624);
             this.btnKb_V.Name = "btnKb_V";
             this.btnKb_V.Size = new System.Drawing.Size(35, 45);
             this.btnKb_V.TabIndex = 58;
@@ -851,7 +851,7 @@ namespace WordleApp
             this.btnKb_B.FlatAppearance.BorderSize = 0;
             this.btnKb_B.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnKb_B.Font = new System.Drawing.Font("Arial", 10F, System.Drawing.FontStyle.Bold);
-            this.btnKb_B.Location = new System.Drawing.Point(257, 600);
+            this.btnKb_B.Location = new System.Drawing.Point(257, 624);
             this.btnKb_B.Name = "btnKb_B";
             this.btnKb_B.Size = new System.Drawing.Size(35, 45);
             this.btnKb_B.TabIndex = 59;
@@ -866,7 +866,7 @@ namespace WordleApp
             this.btnKb_N.FlatAppearance.BorderSize = 0;
             this.btnKb_N.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnKb_N.Font = new System.Drawing.Font("Arial", 10F, System.Drawing.FontStyle.Bold);
-            this.btnKb_N.Location = new System.Drawing.Point(297, 600);
+            this.btnKb_N.Location = new System.Drawing.Point(297, 624);
             this.btnKb_N.Name = "btnKb_N";
             this.btnKb_N.Size = new System.Drawing.Size(35, 45);
             this.btnKb_N.TabIndex = 60;
@@ -881,7 +881,7 @@ namespace WordleApp
             this.btnKb_M.FlatAppearance.BorderSize = 0;
             this.btnKb_M.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnKb_M.Font = new System.Drawing.Font("Arial", 10F, System.Drawing.FontStyle.Bold);
-            this.btnKb_M.Location = new System.Drawing.Point(337, 600);
+            this.btnKb_M.Location = new System.Drawing.Point(337, 624);
             this.btnKb_M.Name = "btnKb_M";
             this.btnKb_M.Size = new System.Drawing.Size(35, 45);
             this.btnKb_M.TabIndex = 61;
@@ -896,7 +896,7 @@ namespace WordleApp
             this.btnKb_BACK.FlatAppearance.BorderSize = 0;
             this.btnKb_BACK.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnKb_BACK.Font = new System.Drawing.Font("Arial", 10F, System.Drawing.FontStyle.Bold);
-            this.btnKb_BACK.Location = new System.Drawing.Point(377, 600);
+            this.btnKb_BACK.Location = new System.Drawing.Point(377, 624);
             this.btnKb_BACK.Name = "btnKb_BACK";
             this.btnKb_BACK.Size = new System.Drawing.Size(50, 45);
             this.btnKb_BACK.TabIndex = 62;
@@ -955,7 +955,7 @@ namespace WordleApp
             this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 15F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.White;
-            this.ClientSize = new System.Drawing.Size(500, 750);
+            this.ClientSize = new System.Drawing.Size(500, 774);
             this.Controls.Add(this.lblGrid_0_0);
             this.Controls.Add(this.lblGrid_0_1);
             this.Controls.Add(this.lblGrid_0_2);
