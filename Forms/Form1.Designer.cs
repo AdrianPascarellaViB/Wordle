@@ -15,11 +15,19 @@ namespace WordleApp.Forms
 
         private void InitializeComponent()
         {
+            this.components = new System.ComponentModel.Container();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Form1));
             this.btnHelp = new System.Windows.Forms.Button();
             this.lblTitle = new System.Windows.Forms.Label();
             this.btnStats = new System.Windows.Forms.Button();
             this.btnNewGame = new System.Windows.Forms.Button();
+            this.helpProvider1 = new System.Windows.Forms.HelpProvider();
+            this.toolTip1 = new System.Windows.Forms.ToolTip(this.components);
+            this.mnuAjuda = new System.Windows.Forms.ToolStripMenuItem();
+            this.mnuAjudaObrir = new System.Windows.Forms.ToolStripMenuItem();
+            this.mnuAjudaFAQ = new System.Windows.Forms.ToolStripMenuItem();
+            this.mnuAjudaSep = new System.Windows.Forms.ToolStripSeparator();
+            this.mnuAjudaQuant = new System.Windows.Forms.ToolStripMenuItem();
             this.lblGrid_0_0 = new System.Windows.Forms.Label();
             this.lblGrid_0_1 = new System.Windows.Forms.Label();
             this.lblGrid_0_2 = new System.Windows.Forms.Label();
@@ -905,9 +913,63 @@ namespace WordleApp.Forms
             this.btnKb_BACK.UseVisualStyleBackColor = false;
             this.btnKb_BACK.Click += new System.EventHandler(this.btnKb_BACK_Click);
             // 
+            // helpProvider1
+            //
+            this.helpProvider1.HelpNamespace = System.IO.Path.Combine(
+                System.Windows.Forms.Application.StartupPath, "Help", "help.html");
+            this.helpProvider1.SetShowHelp(this.btnHelp, true);
+            this.helpProvider1.SetShowHelp(this.btnStats, true);
+            this.helpProvider1.SetShowHelp(this.btnNewGame, true);
+            this.helpProvider1.SetHelpString(this.btnHelp, "Mostra les regles del joc Wordle.");
+            this.helpProvider1.SetHelpString(this.btnStats, "Mostra les estadístiques de la partida.");
+            this.helpProvider1.SetHelpString(this.btnNewGame, "Inicia una nova partida introduint una paraula secreta.");
+            //
+            // toolTip1
+            //
+            this.toolTip1.AutoPopDelay = 5000;
+            this.toolTip1.InitialDelay = 500;
+            this.toolTip1.ReshowDelay = 100;
+            this.toolTip1.SetToolTip(this.btnHelp, "Mostra les regles del joc");
+            this.toolTip1.SetToolTip(this.btnStats, "Mostra les estadístiques de la partida");
+            this.toolTip1.SetToolTip(this.btnNewGame, "Inicia una nova partida amb una paraula nova");
+            this.toolTip1.SetToolTip(this.btnKb_ENTER, "Confirma la paraula introduïda (també: tecla Enter)");
+            this.toolTip1.SetToolTip(this.btnKb_BACK, "Esborra l'última lletra (també: tecla Retrocés)");
+            this.toolTip1.SetToolTip(this.lblTitle, "Wordle - Endevina la paraula de 5 lletres en 6 intents");
+            //
+            // mnuAjuda
+            //
+            this.mnuAjuda.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
+                this.mnuAjudaObrir, this.mnuAjudaFAQ, this.mnuAjudaSep, this.mnuAjudaQuant });
+            this.mnuAjuda.Name = "mnuAjuda";
+            this.mnuAjuda.Text = "Ajuda";
+            //
+            // mnuAjudaObrir
+            //
+            this.mnuAjudaObrir.Name = "mnuAjudaObrir";
+            this.mnuAjudaObrir.ShortcutKeys = System.Windows.Forms.Keys.F1;
+            this.mnuAjudaObrir.ShowShortcutKeys = true;
+            this.mnuAjudaObrir.Text = "Obrir ajuda";
+            this.mnuAjudaObrir.Click += new System.EventHandler(this.mnuAjudaObrir_Click);
+            //
+            // mnuAjudaFAQ
+            //
+            this.mnuAjudaFAQ.Name = "mnuAjudaFAQ";
+            this.mnuAjudaFAQ.Text = "Preguntes freqüents";
+            this.mnuAjudaFAQ.Click += new System.EventHandler(this.mnuAjudaFAQ_Click);
+            //
+            // mnuAjudaSep
+            //
+            this.mnuAjudaSep.Name = "mnuAjudaSep";
+            //
+            // mnuAjudaQuant
+            //
+            this.mnuAjudaQuant.Name = "mnuAjudaQuant";
+            this.mnuAjudaQuant.Text = "Quant a Wordle...";
+            this.mnuAjudaQuant.Click += new System.EventHandler(this.mnuAjudaQuant_Click);
+            //
             // menuStrip
-            // 
-            this.menuStrip.Items.AddRange(new System.Windows.Forms.ToolStripItem[] { this.mnuIdioma });
+            //
+            this.menuStrip.Items.AddRange(new System.Windows.Forms.ToolStripItem[] { this.mnuIdioma, this.mnuAjuda });
             this.menuStrip.Location = new System.Drawing.Point(0, 0);
             this.menuStrip.Name = "menuStrip";
             this.menuStrip.Size = new System.Drawing.Size(500, 24);
@@ -1107,5 +1169,12 @@ namespace WordleApp.Forms
         private System.Windows.Forms.ToolStripMenuItem mnuAngles;
         private System.Windows.Forms.ToolStripMenuItem mnuFrances;
         private System.Windows.Forms.ToolStripMenuItem mnuAlemany;
+        private System.Windows.Forms.HelpProvider helpProvider1;
+        private System.Windows.Forms.ToolTip toolTip1;
+        private System.Windows.Forms.ToolStripMenuItem mnuAjuda;
+        private System.Windows.Forms.ToolStripMenuItem mnuAjudaObrir;
+        private System.Windows.Forms.ToolStripMenuItem mnuAjudaFAQ;
+        private System.Windows.Forms.ToolStripSeparator mnuAjudaSep;
+        private System.Windows.Forms.ToolStripMenuItem mnuAjudaQuant;
     }
 }

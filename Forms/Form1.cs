@@ -141,6 +141,26 @@ namespace WordleApp.Forms
             rm = new ResourceManager("WordleApp.Resources.Strings", typeof(Form1).Assembly);
         }
 
+        private void mnuAjudaObrir_Click(object? sender, EventArgs e)
+        {
+            string helpPath = System.IO.Path.Combine(Application.StartupPath, "Help", "help.html");
+            Help.ShowHelp(this, helpPath);
+        }
+
+        private void mnuAjudaFAQ_Click(object? sender, EventArgs e)
+        {
+            new FaqForm().ShowDialog(this);
+        }
+
+        private void mnuAjudaQuant_Click(object? sender, EventArgs e)
+        {
+            MessageBox.Show(
+                "Wordle App v1.0\nDesenvolupat com a pràctica de l'assignatura DI.",
+                "Quant a Wordle",
+                MessageBoxButtons.OK,
+                MessageBoxIcon.Information);
+        }
+
         private void mnuCatala_Click(object? sender, EventArgs e)
         {
             ChangeLanguage("ca-ES");

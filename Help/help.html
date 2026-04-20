@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ajuda - Wordle App</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            color: #333;
+            line-height: 1.6;
+        }
+        h1 {
+            color: #2c7be5;
+            border-bottom: 3px solid #2c7be5;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #1a5276;
+            border-left: 4px solid #2c7be5;
+            padding-left: 12px;
+            margin-top: 40px;
+        }
+        nav {
+            background: #f0f4ff;
+            border: 1px solid #c0d0f0;
+            border-radius: 8px;
+            padding: 16px 24px;
+            margin-bottom: 30px;
+        }
+        nav ul {
+            margin: 0;
+            padding-left: 20px;
+        }
+        nav li {
+            margin: 6px 0;
+        }
+        nav a {
+            color: #2c7be5;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        .color-box {
+            display: inline-block;
+            width: 24px;
+            height: 24px;
+            border-radius: 4px;
+            vertical-align: middle;
+            margin-right: 8px;
+        }
+        .color-correct { background-color: #4CAF50; }
+        .color-misplaced { background-color: #C9B458; }
+        .color-incorrect { background-color: #787C7E; }
+        .tip {
+            background: #e8f5e9;
+            border-left: 4px solid #4CAF50;
+            padding: 10px 16px;
+            border-radius: 4px;
+            margin: 12px 0;
+        }
+        .warning {
+            background: #fff8e1;
+            border-left: 4px solid #FFC107;
+            padding: 10px 16px;
+            border-radius: 4px;
+            margin: 12px 0;
+        }
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            margin: 16px 0;
+        }
+        th {
+            background: #2c7be5;
+            color: white;
+            padding: 10px;
+            text-align: left;
+        }
+        td {
+            padding: 8px 10px;
+            border-bottom: 1px solid #ddd;
+        }
+        tr:nth-child(even) { background: #f5f7ff; }
+        footer {
+            margin-top: 60px;
+            padding-top: 16px;
+            border-top: 1px solid #ddd;
+            color: #888;
+            font-size: 0.9em;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+<h1>📖 Ajuda - Wordle App</h1>
+
+<nav>
+    <strong>Contingut:</strong>
+    <ul>
+        <li><a href="#intro">1. Introducció</a></li>
+        <li><a href="#installacio">2. Instal·lació</a></li>
+        <li><a href="#primers-passos">3. Primers Passos</a></li>
+        <li><a href="#us-avancat">4. Ús Avançat</a></li>
+        <li><a href="#estadistiques">5. Estadístiques i Informes</a></li>
+    </ul>
+</nav>
+
+<!-- ===================== 1. INTRODUCCIÓ ===================== -->
+<h2 id="intro">1. Introducció</h2>
+
+<p>
+    <strong>Wordle App</strong> és una aplicació d'escriptori basada en el popular joc de paraules
+    Wordle. L'objectiu és endevinar una paraula secreta de <strong>5 lletres</strong> en un màxim
+    de <strong>6 intents</strong>.
+</p>
+<p>
+    Cada cop que introdueixes una paraula, l'aplicació et dóna pistes mitjançant colors:
+</p>
+<ul>
+    <li><span class="color-box color-correct"></span><strong>Verd:</strong> la lletra és correcta i està en la posició correcta.</li>
+    <li><span class="color-box color-misplaced"></span><strong>Groc/Taronja:</strong> la lletra existeix a la paraula però en una posició diferent.</li>
+    <li><span class="color-box color-incorrect"></span><strong>Gris:</strong> la lletra no apareix a la paraula.</li>
+</ul>
+<p>
+    L'aplicació suporta <strong>5 idiomes</strong>: Català, Castellà, Anglès, Francès i Alemany.
+    Pots canviar l'idioma en qualsevol moment des del menú <em>Idioma</em>.
+</p>
+
+<!-- ===================== 2. INSTAL·LACIÓ ===================== -->
+<h2 id="installacio">2. Instal·lació</h2>
+
+<h3>Requisits del sistema</h3>
+<table>
+    <tr><th>Component</th><th>Requisit</th></tr>
+    <tr><td>Sistema operatiu</td><td>Windows 10 / 11 (64 bits)</td></tr>
+    <tr><td>Framework</td><td>.NET 10.0 Runtime (Windows)</td></tr>
+    <tr><td>Memòria RAM</td><td>Mínim 256 MB</td></tr>
+    <tr><td>Espai en disc</td><td>Mínim 50 MB</td></tr>
+</table>
+
+<h3>Passos d'instal·lació</h3>
+<ol>
+    <li>Descarrega el paquet de l'aplicació (<code>WordleApp.zip</code>) des del repositori.</li>
+    <li>Descomprimeix el fitxer en una carpeta de la teva elecció (ex: <code>C:\WordleApp</code>).</li>
+    <li>Si no tens .NET 10.0 instal·lat, descarrega'l des de
+        <a href="https://dotnet.microsoft.com/download/dotnet/10.0" target="_blank">dotnet.microsoft.com</a>.</li>
+    <li>Executa <code>WordleApp.exe</code> per iniciar el joc.</li>
+</ol>
+
+<div class="tip">
+    <strong>Consell:</strong> Pots crear una drecera a l'escriptori fent clic dret sobre
+    <code>WordleApp.exe</code> i seleccionant "Enviar a → Escriptori (crear drecera)".
+</div>
+
+<h3>Desinstal·lació</h3>
+<p>
+    Per desinstal·lar l'aplicació, simplement elimina la carpeta on la vas descomprimir.
+    No s'escriuen claus de registre ni fitxers fora d'aquesta carpeta (excepte les estadístiques
+    guardades localment).
+</p>
+
+<!-- ===================== 3. PRIMERS PASSOS ===================== -->
+<h2 id="primers-passos">3. Primers Passos</h2>
+
+<h3>Selecció d'idioma</h3>
+<p>
+    En iniciar l'aplicació per primera vegada, apareixerà un diàleg per seleccionar l'idioma
+    de la interfície. Pots canviar-lo en qualsevol moment des del menú <strong>Idioma</strong>
+    a la barra de menús.
+</p>
+
+<h3>Iniciar una partida</h3>
+<ol>
+    <li>Fes clic al botó <strong>"Nova partida"</strong> (blau, a la part superior).</li>
+    <li>Escriu la paraula secreta que vols que l'altre jugador endevini (5 lletres).</li>
+    <li>Confirma amb <strong>Acceptar</strong>. El joc comença!</li>
+</ol>
+
+<h3>Introduir una paraula</h3>
+<p>Tens dues opcions per escriure les teves propostes:</p>
+<ul>
+    <li><strong>Teclat físic:</strong> escriu directament les lletres i prem <kbd>Enter</kbd>.</li>
+    <li><strong>Teclat virtual:</strong> fes clic als botons de lletres a la part inferior
+        i prem el botó <strong>ENTER</strong> en pantalla.</li>
+</ul>
+<p>
+    Per esborrar l'última lletra usa la tecla <kbd>Retrocés</kbd> o el botó <strong>⌫</strong>.
+</p>
+
+<div class="warning">
+    <strong>Important:</strong> La paraula ha de tenir exactament 5 lletres. No es pot confirmar
+    una paraula incompleta.
+</div>
+
+<!-- ===================== 4. ÚS AVANÇAT ===================== -->
+<h2 id="us-avancat">4. Ús Avançat</h2>
+
+<h3>Estratègies de joc</h3>
+<p>
+    Per maximitzar les teves possibilitats d'èxit, segueix aquests consells:
+</p>
+<ul>
+    <li>Comença amb paraules que continguin les vocals més freqüents: <strong>A, E, I, O</strong>.</li>
+    <li>Evita repetir lletres que ja saps que estan marcades en gris.</li>
+    <li>Fixa't en les lletres en groc: existeixen a la paraula, però en una altra posició.</li>
+    <li>Intenta cobrir el màxim de lletres possibles en les primeres jugades.</li>
+</ul>
+
+<h3>Interpretació dels colors</h3>
+<table>
+    <tr>
+        <th>Color</th>
+        <th>Significat</th>
+        <th>Exemple</th>
+    </tr>
+    <tr>
+        <td><span class="color-box color-correct"></span> Verd</td>
+        <td>Lletra correcta en posició correcta</td>
+        <td>La 'C' és la 1a lletra de la paraula</td>
+    </tr>
+    <tr>
+        <td><span class="color-box color-misplaced"></span> Groc</td>
+        <td>Lletra present però en posició incorrecta</td>
+        <td>La 'A' existeix però no és la 2a lletra</td>
+    </tr>
+    <tr>
+        <td><span class="color-box color-incorrect"></span> Gris</td>
+        <td>Lletra no present a la paraula</td>
+        <td>La 'Z' no apareix a la paraula</td>
+    </tr>
+</table>
+
+<h3>Canvi d'idioma durant la partida</h3>
+<p>
+    Pots canviar l'idioma de la interfície en qualsevol moment, fins i tot durant una partida en curs.
+    L'estat de la graella i les lletres introduïdes es conserven al canviar d'idioma.
+</p>
+
+<h3>Dreceres de teclat</h3>
+<table>
+    <tr><th>Tecla</th><th>Acció</th></tr>
+    <tr><td><kbd>A-Z</kbd></td><td>Afegir lletra a la paraula actual</td></tr>
+    <tr><td><kbd>Enter</kbd></td><td>Confirmar la paraula introduïda</td></tr>
+    <tr><td><kbd>Retrocés</kbd></td><td>Esborrar l'última lletra</td></tr>
+    <tr><td><kbd>F1</kbd></td><td>Obrir aquesta ajuda</td></tr>
+</table>
+
+<!-- ===================== 5. ESTADÍSTIQUES I INFORMES ===================== -->
+<h2 id="estadistiques">5. Estadístiques i Informes</h2>
+
+<h3>Accés a les estadístiques</h3>
+<p>
+    Fes clic al botó <strong>📈</strong> a la part superior dreta de la finestra per obrir
+    el panell d'estadístiques.
+</p>
+
+<h3>Mètriques disponibles</h3>
+<table>
+    <tr><th>Mètrica</th><th>Descripció</th></tr>
+    <tr><td>Partides jugades</td><td>Nombre total de partides completades</td></tr>
+    <tr><td>Percentatge de victòries</td><td>Proporció de partides guanyades respecte al total</td></tr>
+    <tr><td>Ratxa actual</td><td>Nombre de victòries consecutives actuals</td></tr>
+    <tr><td>Millor ratxa</td><td>Nombre màxim de victòries consecutives aconseguit</td></tr>
+</table>
+
+<h3>Compartir resultats</h3>
+<p>
+    Un cop acabada la partida, pots compartir la teva graella de resultats. L'aplicació
+    genera automàticament una versió amb emojis de colors que pots copiar al portapapers
+    i enganxar a qualsevol xat o xarxa social:
+</p>
+<pre>
+Wordle (4/6)
+
+⬛🟨⬛⬛⬛
+🟩⬛🟨⬛⬛
+🟩🟩⬛🟨⬛
+🟩🟩🟩🟩🟩
+</pre>
+
+<div class="tip">
+    <strong>Consell:</strong> Les estadístiques es guarden automàticament durant la sessió.
+    Tanca i obre de nou l'aplicació si vols reiniciar els comptadors.
+</div>
+
+<footer>
+    Wordle App v1.0 &mdash; Documentació d'ajuda &mdash; Assignatura DI
+</footer>
+
+</body>
+</html>
